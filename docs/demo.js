@@ -16,6 +16,18 @@
   });
   syncThemeLabel();
 
+  // ---------- GitHub star count (optional; the buttons work without it) ----------
+  fetch('https://api.github.com/repos/ninadsutrave/skim')
+    .then((r) => (r.ok ? r.json() : null))
+    .then((repo) => {
+      if (!repo || !repo.stargazers_count) return;
+      document.querySelectorAll('.stars').forEach((el) => {
+        el.textContent = repo.stargazers_count.toLocaleString('en-US');
+        el.hidden = false;
+      });
+    })
+    .catch(() => {});
+
   // ---------- The mock pull request ----------
   // [path, additions, deletions, lines]; lines: [kind, text], kind ' ' | '+' | '-' | '@'
   const FILES = [

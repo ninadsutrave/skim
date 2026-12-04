@@ -363,7 +363,7 @@ section { padding: 120px 0 0; }
 .facts li { padding: 22px 22px 0 0; }
 .facts li + li { padding-left: 22px; border-left: 1px solid var(--line); }
 .facts b { display: block; font-size: 16px; }
-.facts span { display: block; margin-top: 6px; color: var(--muted); font-size: 14.5px; }
+.facts li > span { display: block; margin-top: 6px; color: var(--muted); font-size: 14.5px; }
 
 /* ---------- End + footer ---------- */
 .end { text-align: center; padding-bottom: 120px; }
@@ -396,3 +396,9 @@ section { padding: 120px 0 0; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- Star on GitHub ---------- */
+.btn.star, .nav-star { gap: 8px; }
+.btn.star svg, .nav-star svg { width: 16px; height: 16px; fill: #e3b341; }
+.stars { margin-left: 2px; padding: 1px 8px; border-radius: 999px; background: var(--line); font-size: 12.5px; font-weight: 600; color: var(--fg); }
+.links .nav-star { display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--fg); font-weight: 600; font-size: 14px; }

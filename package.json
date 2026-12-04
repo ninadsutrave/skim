@@ -8,9 +8,11 @@
   "repository": "github:ninadsutrave/skim",
   "scripts": {
     "test": "node --test tests/",
-    "package": "./package.sh"
+    "package": "./package.sh",
+    "site": "cp lib.js docs/lib.js && cp store/screenshot-*.png store/promo-marquee-1400x560.png docs/assets/"
   },
   "engines": {
     "node": ">=18"
-  }
+  },
+  "homepage": "https://ninadsutrave.github.io/skim/"
 }

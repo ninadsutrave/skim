@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skim · Review the code, skip the noise</title>
+  <meta name="description" content="Skim is a Chrome extension that hides tests, docs, lock files and generated code from GitHub pull request reviews, and fixes the +/- counts to match.">
+  <meta property="og:title" content="Skim · Review the code, skip the noise">
+  <meta property="og:description" content="Hide tests, docs, lock files and generated code from GitHub pull request reviews.">
+  <meta property="og:image" content="https://ninadsutrave.github.io/skim/assets/promo-marquee-1400x560.png">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <script>
+    // Set the theme before first paint to avoid a flash.
+    (function () {
+      var saved = localStorage.getItem('skim-theme');
+      var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    })();
+  </script>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="28" height="28">Skim</a>
+      <nav class="links" aria-label="Sections">
+        <a href="#why">Why</a>
+        <a href="#demo">Demo</a>
+        <a href="#features">Features</a>
+        <a href="https://github.com/ninadsutrave/skim">GitHub</a>
+      </nav>
+      <button class="theme" type="button" aria-label="Switch to dark mode" title="Toggle light / dark">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <span class="chip">Chrome extension for GitHub pull requests</span>
+        <h1>Review the code.<br><span class="grad">Skip the noise.</span></h1>
+        <p class="lede">Skim hides tests, docs, lock files and generated code from a pull request, and recounts the <span class="mono">+/−</span> lines without them. You read what changed in the product first, and bring the rest back with one click.</p>
+        <div class="ctas">
+          <a class="btn primary" href="#demo">Try the demo</a>
+          <a class="btn" href="https://github.com/ninadsutrave/skim#install-unpacked">Install from GitHub</a>
+          <span class="soon">Chrome Web Store listing in review</span>
+        </div>
+        <figure class="hero-shot">
+          <img src="assets/screenshot-1-review.png" alt="Skim on a django pull request: 13 test files hidden, counts updated to +193 −148" width="1280" height="800">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Why -->
+    <section id="why" class="why">
+      <div class="wrap">
+        <span class="chip">Why it matters</span>
+        <h2>AI writes more of the code.<br><span class="grad">People still sign off on it.</span></h2>
+        <p class="lede">Teams ship more changes than ever, and most still put a human between a pull request and production. That reviewer's attention is the scarce part.</p>
+        <div class="stats">
+          <article class="stat">
+            <b>82%</b>
+            <p>say developers still manually review most or all AI-generated code before it's merged.</p>
+            <cite><a href="https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it">LeadDev AI Code Review Report 2026</a>, 377 engineers and leaders, sponsored by CodeRabbit<sup>1</sup></cite>
+          </article>
+          <article class="stat">
+            <b>76%</b>
+            <p>say their team uses AI coding tools on business-critical or mission-critical services.</p>
+            <cite><a href="https://www.sonarsource.com/blog/state-of-code-developer-survey-report-2027/">Sonar State of Code 2027</a>, 1,026 developers and managers<sup>2</sup></cite>
+          </article>
+          <article class="stat">
+            <b>76%</b>
+            <p>agree "we generate AI code faster than we can verify it."</p>
+            <cite><a href="https://www.sonarsource.com/blog/state-of-code-developer-survey-report-2027/">Sonar State of Code 2027</a><sup>2</sup></cite>
+          </article>
+          <article class="stat">
+            <b>68%</b>
+            <p>say reviewers don't consistently know which changes need deeper scrutiny.</p>
+            <cite><a href="https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it">LeadDev AI Code Review Report 2026</a><sup>1</sup></cite>
+          </article>
+        </div>
+        <p class="so">Skim doesn't review anything for you. It takes the files you'd skim anyway out of the way, so the minutes you spend go to the code that runs.</p>
+      </div>
+    </section>
+
+    <!-- Demo -->
+    <section id="demo" class="demo">
+      <div class="wrap">
+        <span class="chip">Try it</span>
+        <h2>Tick a box. <span class="grad">Watch the PR shrink.</span></h2>
+        <p class="lede">A mock pull request running Skim's real matching code. Change the presets or write your own patterns.</p>
+
+        <div class="demo-grid">
+          <aside class="popup" aria-label="Skim settings">
+            <div class="popup-head">
+              <img src="assets/mark.svg" alt="" width="22" height="22">
+              <div><strong>Skim</strong><span>acme/checkout</span></div>
+            </div>
+            <h3>Hide</h3>
+            <div id="presets"></div>
+            <h3><label for="patterns">Your patterns</label></h3>
+            <textarea id="patterns" rows="4" spellcheck="false" placeholder="*.md&#10;!README.md"></textarea>
+            <p class="help">One per line, like .gitignore. Try <button type="button" data-try="CHANGELOG.md">CHANGELOG.md</button> or <button type="button" data-try="web/">web/</button></p>
+          </aside>
+
+          <div class="gh" id="gh">
+            <div class="gh-top">
+              <div class="gh-title">Add retries to payment webhooks <span>#482</span></div>
+              <div class="gh-meta"><span class="gh-open">Open</span> <b>mira-k</b> wants to merge 6 commits into <code>main</code></div>
+            </div>
+            <div class="gh-tabs">
+              <span class="gh-tab">Conversation <i>4</i></span>
+              <span class="gh-tab">Commits <i>6</i></span>
+              <span class="gh-tab active">Files changed <i id="fileCount">0</i></span>
+              <span class="gh-stat">
+                <span class="add" id="addCount">+0</span>
+                <span class="del" id="delCount">−0</span>
+                <span class="sq" id="squares"></span>
+                <button type="button" class="skim-pill" id="pill"></button>
+              </span>
+            </div>
+            <div class="gh-body">
+              <ul class="tree" id="tree" aria-label="Changed files"></ul>
+              <div class="diffs" id="diffs"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="features">
+      <div class="wrap">
+        <span class="chip">What you get</span>
+        <h2>Small, fast, <span class="grad">and yours to tune.</span></h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Counts that add up</h3>
+            <p>The <span class="mono">+/−</span> lines, the diffstat squares and the Files changed tab all leave hidden files out.</p>
+            <img src="assets/screenshot-2-counts.png" alt="Header counts with and without Skim" loading="lazy" width="1280" height="800">
+          </article>
+          <article class="card">
+            <h3>Rules per repo</h3>
+            <p>Presets for tests, docs, lock files and generated code, plus your own .gitignore-style patterns.</p>
+            <img src="assets/screenshot-3-rules.png" alt="Skim popup with per-repo settings" loading="lazy" width="1280" height="800">
+          </article>
+          <article class="card">
+            <h3>Knows test files</h3>
+            <p>Test folders and each major language's naming, without catching look-alikes like Contest.java.</p>
+            <img src="assets/screenshot-4-languages.png" alt="Test file names Skim recognises" loading="lazy" width="1280" height="800">
+          </article>
+        </div>
+        <ul class="facts">
+          <li><b>Private by design</b><span>Runs in your browser. No analytics, no servers. <a href="https://github.com/ninadsutrave/skim/blob/main/PRIVACY.md">Privacy policy</a></span></li>
+          <li><b>Both review pages</b><span>The new <span class="mono">/changes</span> page and the classic <span class="mono">/files</span> page, public and private repos.</span></li>
+          <li><b>Fast on big PRs</b><span>Filters a 900-file pull request in about 10 ms.</span></li>
+          <li><b>Open source</b><span>MIT licensed. <a href="https://github.com/ninadsutrave/skim">Read the code</a></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="end">
+      <div class="wrap">
+        <h2>Spend review time on <span class="grad">the code that runs.</span></h2>
+        <div class="ctas center">
+          <a class="btn primary" href="https://github.com/ninadsutrave/skim#install-unpacked">Install from GitHub</a>
+          <a class="btn" href="https://github.com/ninadsutrave/skim">Star on GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <ol class="refs">
+        <li><a href="https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it">VentureBeat, "Nearly half of surveyed engineers and leaders say the AI agents that write their code also review it"</a>, 24 Nov 2026, on the LeadDev AI Code Review Report 2026 (377 respondents in the US and Europe; sponsored by CodeRabbit). Also: <a href="https://www.coderabbit.ai/newsroom/coderabbit-survey-ai-code-faster-than-humans-can-validate">CodeRabbit press release</a>.</li>
+        <li><a href="https://www.sonarsource.com/blog/state-of-code-developer-survey-report-2027/">Sonar, "State of Code Developer Survey 2027"</a>, 12 Nov 2026 (1,026 developers and engineering managers, fielded September 2026). Sonar sells code-quality tools.</li>
+      </ol>
+      <div class="foot-row">
+        <span>© 2026 <a href="https://ninadsutrave.com">Ninad Sutrave</a> · MIT License</span>
+        <span><a href="https://github.com/ninadsutrave/skim/blob/main/PRIVACY.md">Privacy</a> · <a href="https://github.com/ninadsutrave/skim">GitHub</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="lib.js"></script>
+  <script src="demo.js"></script>
+</body>
+</html>

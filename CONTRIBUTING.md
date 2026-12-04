@@ -26,6 +26,7 @@ No build step and no dependencies. You need Chrome and Node.js 18 or newer (for 
 | `popup.html`, `popup.js`, `popup.css` | The toolbar popup with presets and patterns. |
 | `tests/` | Node tests for `lib.js`. |
 | `store/` | Chrome Web Store images and their HTML sources. |
+| `docs/` | The website on GitHub Pages, with an interactive demo. Run `npm run site` after changing `lib.js` or the store images, so the site uses the same rules. |
 
 ## Tests
 

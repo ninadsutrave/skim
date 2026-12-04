@@ -402,3 +402,35 @@ section { padding: 120px 0 0; }
 .btn.star svg, .nav-star svg { width: 16px; height: 16px; fill: #e3b341; }
 .stars { margin-left: 2px; padding: 1px 8px; border-radius: 999px; background: var(--line); font-size: 12.5px; font-weight: 600; color: var(--fg); }
 .links .nav-star { display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--fg); font-weight: 600; font-size: 14px; }
+
+/* ---------- Demo right under the hero, fits one screen ---------- */
+.hero { padding-top: 88px; }
+.demo { padding-top: 56px; }
+.hint-line { margin: 0; color: var(--muted); font-size: 15.5px; }
+.hint-line b { color: var(--fg); }
+.demo-grid { margin-top: 16px; }
+.popup { top: 80px; }
+.gh-body { height: 460px; min-height: 0; }
+.tree, .diffs { overflow-y: auto; scrollbar-width: thin; }
+.diffs { gap: 8px; padding: 10px; }
+.diff { flex-shrink: 0; }
+.diff header { padding: 6px 10px; }
+.diff .collapsed { padding: 4px 10px; font-size: 12px; }
+.gh-top { padding: 16px 20px 0; }
+.gh-title { font-size: 19px; }
+.gh-tabs { margin-top: 12px; }
+@media (max-width: 700px) { .gh-body { height: 420px; } }
+@media (max-width: 700px) {
+  .popup { padding: 12px 14px; }
+  .popup-head { display: none; }
+  .popup h3:first-of-type { margin-top: 0; }
+  #presets { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 12px; }
+  .preset .hint { display: none; }
+  .popup textarea { height: 56px; }
+  .popup .help { display: none; }
+}
+@media (max-width: 700px) {
+  .gh-tabs { flex-wrap: wrap; }
+  .gh-stat { order: -1; flex-basis: 100%; margin: 0 0 10px; }
+  .gh-title { font-size: 17px; }
+}

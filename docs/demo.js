@@ -170,7 +170,8 @@
     card.className = 'diff';
     let oldN = 0;
     let newN = 0;
-    const rows = f.lines.map(([k, t]) => {
+    const shownLines = f.lines.slice(0, 5);
+    const rows = shownLines.map(([k, t]) => {
       if (k === '@') {
         const m = /-(\d+)(?:,\d+)? \+(\d+)/.exec(t);
         oldN = +m[1];
@@ -182,7 +183,7 @@
       const n = k === '-' ? '' : newN++;
       return `<tr class="${cls}"><td class="n">${o}</td><td class="n">${n}</td><td>${k === ' ' ? ' ' : k} ${esc(t)}</td></tr>`;
     }).join('');
-    const rest = f.add + f.del - f.lines.filter(([k]) => k === '+' || k === '-').length;
+    const rest = f.add + f.del - shownLines.filter(([k]) => k === '+' || k === '-').length;
     card.innerHTML = `<header><span class="path">${esc(f.path)}</span><span class="nums"><span class="add">+${f.add}</span><span class="del">−${f.del}</span><span class="sq">${squares(f.add, f.del)}</span></span></header>
       <table>${rows}</table>${rest > 0 ? `<div class="collapsed">${rest} more changed lines</div>` : ''}`;
     f.card = card;

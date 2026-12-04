@@ -23,8 +23,11 @@
   <header class="nav">
     <div class="wrap nav-inner">
       <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="28" height="28">Skim</a>
-      <nav class="links" aria-label="Links">
-        <a class="nav-star" href="https://github.com/ninadsutrave/skim"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>Star<span class="stars" hidden></span></a>
+      <nav class="links" aria-label="Sections">
+        <a href="#why">Why</a>
+        <a href="#demo">Demo</a>
+        <a href="#features">Features</a>
+        <a href="https://github.com/ninadsutrave/skim">GitHub</a>
       </nav>
       <button class="theme" type="button" aria-label="Switch to dark mode" title="Toggle light / dark">
         <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
@@ -34,23 +37,61 @@
   </header>
 
   <main id="top">
+    <!-- Hero -->
     <section class="hero">
       <div class="wrap">
         <span class="chip">Chrome extension for GitHub pull requests</span>
         <h1>Review the code.<br><span class="grad">Skip the noise.</span></h1>
-        <p class="lede">Skim hides tests, docs, lock files and generated code from a pull request, and recounts the <span class="mono">+/−</span> lines without them.</p>
+        <p class="lede">Skim hides tests, docs, lock files and generated code from a pull request, and recounts the <span class="mono">+/−</span> lines without them. You read what changed in the product first, and bring the rest back with one click.</p>
         <div class="ctas">
-          <a class="btn primary" href="https://github.com/ninadsutrave/skim#install-unpacked">Install from GitHub</a>
-          <a class="btn star" href="https://github.com/ninadsutrave/skim" aria-label="Star Skim on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>Star on GitHub<span class="stars" hidden></span></a>
+          <a class="btn primary" href="#demo">Try the demo</a>
+          <a class="btn" href="https://github.com/ninadsutrave/skim#install-unpacked">Install from GitHub</a>
           <span class="soon">Chrome Web Store listing in review</span>
         </div>
+        <figure class="hero-shot">
+          <img src="assets/screenshot-1-review.png" alt="Skim on a django pull request: 13 test files hidden, counts updated to +193 −148" width="1280" height="800">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Why -->
+    <section id="why" class="why">
+      <div class="wrap">
+        <span class="chip">Why it matters</span>
+        <h2>AI writes more of the code.<br><span class="grad">People still sign off on it.</span></h2>
+        <p class="lede">Teams ship more changes than ever, and most still put a human between a pull request and production. That reviewer's attention is the scarce part.</p>
+        <div class="stats">
+          <article class="stat">
+            <b>82%</b>
+            <p>say developers still manually review most or all AI-generated code before it's merged.</p>
+            <cite><a href="https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it">LeadDev AI Code Review Report 2026</a>, 377 engineers and leaders, sponsored by CodeRabbit<sup>1</sup></cite>
+          </article>
+          <article class="stat">
+            <b>76%</b>
+            <p>say their team uses AI coding tools on business-critical or mission-critical services.</p>
+            <cite><a href="https://www.sonarsource.com/blog/state-of-code-developer-survey-report-2027/">Sonar State of Code 2027</a>, 1,026 developers and managers<sup>2</sup></cite>
+          </article>
+          <article class="stat">
+            <b>76%</b>
+            <p>agree "we generate AI code faster than we can verify it."</p>
+            <cite><a href="https://www.sonarsource.com/blog/state-of-code-developer-survey-report-2027/">Sonar State of Code 2027</a><sup>2</sup></cite>
+          </article>
+          <article class="stat">
+            <b>68%</b>
+            <p>say reviewers don't consistently know which changes need deeper scrutiny.</p>
+            <cite><a href="https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it">LeadDev AI Code Review Report 2026</a><sup>1</sup></cite>
+          </article>
+        </div>
+        <p class="so">Skim doesn't review anything for you. It takes the files you'd skim anyway out of the way, so the minutes you spend go to the code that runs.</p>
       </div>
     </section>
 
     <!-- Demo -->
     <section id="demo" class="demo">
       <div class="wrap">
-        <p class="hint-line">Try it: tick a box and watch the pull request shrink.</p>
+        <span class="chip">Try it</span>
+        <h2>Tick a box. <span class="grad">Watch the PR shrink.</span></h2>
+        <p class="lede">A mock pull request running Skim's real matching code. Change the presets or write your own patterns.</p>
 
         <div class="demo-grid">
           <aside class="popup" aria-label="Skim settings">
@@ -90,11 +131,44 @@
       </div>
     </section>
 
-    <section class="why">
-      <div class="wrap why-row">
-        <p><b>82%</b> say most or all AI-written code is still reviewed by hand before merging.<sup><a href="#ref1">1</a></sup></p>
-        <p><b>76%</b> say their team uses AI coding tools on business-critical services.<sup><a href="#ref2">2</a></sup></p>
-        <p>Reviewer attention is the scarce part. Skim spends it on the code that runs.</p>
+    <!-- Features -->
+    <section id="features" class="features">
+      <div class="wrap">
+        <span class="chip">What you get</span>
+        <h2>Small, fast, <span class="grad">and yours to tune.</span></h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Counts that add up</h3>
+            <p>The <span class="mono">+/−</span> lines, the diffstat squares and the Files changed tab all leave hidden files out.</p>
+            <img src="assets/screenshot-2-counts.png" alt="Header counts with and without Skim" loading="lazy" width="1280" height="800">
+          </article>
+          <article class="card">
+            <h3>Rules per repo</h3>
+            <p>Presets for tests, docs, lock files and generated code, plus your own .gitignore-style patterns.</p>
+            <img src="assets/screenshot-3-rules.png" alt="Skim popup with per-repo settings" loading="lazy" width="1280" height="800">
+          </article>
+          <article class="card">
+            <h3>Knows test files</h3>
+            <p>Test folders and each major language's naming, without catching look-alikes like Contest.java.</p>
+            <img src="assets/screenshot-4-languages.png" alt="Test file names Skim recognises" loading="lazy" width="1280" height="800">
+          </article>
+        </div>
+        <ul class="facts">
+          <li><b>Private by design</b><span>Runs in your browser. No analytics, no servers. <a href="https://github.com/ninadsutrave/skim/blob/main/PRIVACY.md">Privacy policy</a></span></li>
+          <li><b>Both review pages</b><span>The new <span class="mono">/changes</span> page and the classic <span class="mono">/files</span> page, public and private repos.</span></li>
+          <li><b>Fast on big PRs</b><span>Filters a 900-file pull request in about 10 ms.</span></li>
+          <li><b>Open source</b><span>MIT licensed. <a href="https://github.com/ninadsutrave/skim">Read the code</a></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="end">
+      <div class="wrap">
+        <h2>Spend review time on <span class="grad">the code that runs.</span></h2>
+        <div class="ctas center">
+          <a class="btn primary" href="https://github.com/ninadsutrave/skim#install-unpacked">Install from GitHub</a>
+          <a class="btn" href="https://github.com/ninadsutrave/skim">Star on GitHub</a>
+        </div>
       </div>
     </section>
   </main>
@@ -102,8 +176,8 @@
   <footer class="foot">
     <div class="wrap">
       <ol class="refs">
-        <li id="ref1"><a href="https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it">VentureBeat, "Nearly half of surveyed engineers and leaders say the AI agents that write their code also review it"</a>, 24 Nov 2026, on the LeadDev AI Code Review Report 2026 (377 respondents in the US and Europe; sponsored by CodeRabbit). Also: <a href="https://www.coderabbit.ai/newsroom/coderabbit-survey-ai-code-faster-than-humans-can-validate">CodeRabbit press release</a>.</li>
-        <li id="ref2"><a href="https://www.sonarsource.com/blog/state-of-code-developer-survey-report-2027/">Sonar, "State of Code Developer Survey 2027"</a>, 12 Nov 2026 (1,026 developers and engineering managers, fielded September 2026). Sonar sells code-quality tools.</li>
+        <li><a href="https://venturebeat.com/technology/nearly-half-of-surveyed-engineers-and-leaders-say-the-ai-agents-that-write-their-code-also-review-it">VentureBeat, "Nearly half of surveyed engineers and leaders say the AI agents that write their code also review it"</a>, 24 Nov 2026, on the LeadDev AI Code Review Report 2026 (377 respondents in the US and Europe; sponsored by CodeRabbit). Also: <a href="https://www.coderabbit.ai/newsroom/coderabbit-survey-ai-code-faster-than-humans-can-validate">CodeRabbit press release</a>.</li>
+        <li><a href="https://www.sonarsource.com/blog/state-of-code-developer-survey-report-2027/">Sonar, "State of Code Developer Survey 2027"</a>, 12 Nov 2026 (1,026 developers and engineering managers, fielded September 2026). Sonar sells code-quality tools.</li>
       </ol>
       <div class="foot-row">
         <span>© 2026 <a href="https://ninadsutrave.com">Ninad Sutrave</a> · MIT License</span>

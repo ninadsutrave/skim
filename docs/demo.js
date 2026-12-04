@@ -16,6 +16,18 @@
   });
   syncThemeLabel();
 
+  // ---------- GitHub star count (optional; the buttons work without it) ----------
+  fetch('https://api.github.com/repos/ninadsutrave/skim')
+    .then((r) => (r.ok ? r.json() : null))
+    .then((repo) => {
+      if (!repo || !repo.stargazers_count) return;
+      document.querySelectorAll('.stars').forEach((el) => {
+        el.textContent = repo.stargazers_count.toLocaleString('en-US');
+        el.hidden = false;
+      });
+    })
+    .catch(() => {});
+
   // ---------- The mock pull request ----------
   // [path, additions, deletions, lines]; lines: [kind, text], kind ' ' | '+' | '-' | '@'
   const FILES = [
@@ -119,6 +131,7 @@
     label.innerHTML = `<input type="checkbox"><span></span><span class="hint"></span>`;
     const box = label.querySelector('input');
     box.checked = !!settings.presets[key];
+    box.setAttribute('aria-label', p.label);
     label.children[1].textContent = p.label;
     label.children[2].textContent = p.hint;
     box.addEventListener('change', () => { settings.presets[key] = box.checked; shown = false; render(); });

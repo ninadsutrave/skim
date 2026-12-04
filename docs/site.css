@@ -396,3 +396,26 @@ section { padding: 120px 0 0; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- Short layout ---------- */
+.hero { padding-top: 80px; }
+.demo { padding-top: 56px; }
+.demo-grid { margin-top: 16px; }
+.hint-line { margin: 0; color: var(--muted); font-size: 15px; }
+.why { padding: 72px 0 64px; }
+.why-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; border-top: 1px solid var(--line); padding-top: 28px; }
+.why-row p { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.5; }
+.why-row b { display: block; margin-bottom: 4px; color: var(--fg); font-size: 40px; letter-spacing: -0.04em; line-height: 1; }
+.why-row p:nth-child(1) b, .why-row p:nth-child(2) b { background: linear-gradient(92deg, var(--green-hi), var(--teal)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.why-row p:last-child { align-self: end; color: var(--fg); }
+.why-row sup a { color: var(--muted); text-decoration: none; margin-left: 2px; }
+.foot .refs { font-size: 12.5px; }
+@media (max-width: 700px) { .why-row { grid-template-columns: 1fr; gap: 20px; } }
+.gh-body { height: 560px; min-height: 0; }
+.tree, .diffs { overflow-y: auto; scrollbar-width: thin; }
+@media (max-width: 700px) { .gh-body { height: 520px; } }
+.diff { flex-shrink: 0; }
+.btn.star, .nav-star { gap: 8px; }
+.btn.star svg, .nav-star svg { width: 16px; height: 16px; fill: #e3b341; }
+.stars { margin-left: 2px; padding: 1px 8px; border-radius: 999px; background: var(--line); font-size: 12.5px; font-weight: 600; color: var(--fg); }
+.links .nav-star { display: inline-flex; align-items: center; height: 34px; padding: 0 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--fg); font-weight: 600; font-size: 14px; }

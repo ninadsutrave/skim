@@ -1,6 +1,6 @@
 # Privacy policy
 
-_Last updated: 4 December 2026_
+_Last updated: 4 December 2026. Also published at [ninadsutrave.github.io/skim/privacy.html](https://ninadsutrave.github.io/skim/privacy.html)._
 
 Skim for GitHub PRs ("Skim") is a Chrome extension that hides chosen files from GitHub pull request reviews. This policy explains what data it handles.
 

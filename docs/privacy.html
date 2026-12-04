@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · Skim</title>
+  <meta name="description" content="Skim does not collect, send or sell any data. Everything it does happens in your browser.">
+  <meta property="og:title" content="Skim · Review the code, skip the noise">
+  <meta property="og:description" content="Hide tests, docs, lock files and generated code from GitHub pull request reviews.">
+  <meta property="og:image" content="https://ninadsutrave.github.io/skim/assets/promo-marquee-1400x560.png">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <script>
+    // Set the theme before first paint to avoid a flash.
+    (function () {
+      var saved = localStorage.getItem('skim-theme');
+      var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    })();
+  </script>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="./"><img src="assets/mark.svg" alt="" width="28" height="28">Skim</a>
+      <nav class="links" aria-label="Sections">
+        <a href="./#demo">Demo</a>
+        <a href="./#why">Why</a>
+        <a href="./#features">Features</a>
+        <a class="nav-star" href="https://github.com/ninadsutrave/skim"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/></svg>Star<span class="stars" hidden></span></a>
+      </nav>
+      <button class="theme" type="button" aria-label="Switch to dark mode" title="Toggle light / dark">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="legal">
+    <div class="wrap">
+      <span class="chip">Privacy policy</span>
+      <h1>Your code stays<br><span class="grad">in your browser.</span></h1>
+      <p class="updated">Last updated: 4 December 2026</p>
+
+      <p>Skim for GitHub PRs ("Skim") is a Chrome extension that hides chosen files from GitHub pull request reviews. This page explains what data it handles.</p>
+
+      <h2>Summary</h2>
+      <p>Skim does not collect, store on a server, sell or share any personal data. Everything it does happens in your browser.</p>
+
+      <h2>What Skim reads</h2>
+      <ul>
+        <li><b>GitHub pull request pages.</b> On <code>github.com</code> pull request pages, Skim reads file paths and the <code>+/-</code> line counts shown on the page, so it can hide files and update the counts.</li>
+        <li><b>The pull request's <code>.diff</code>.</b> Skim downloads <code>https://github.com/&lt;owner&gt;/&lt;repo&gt;/pull/&lt;number&gt;.diff</code> (which GitHub serves from <code>patch-diff.githubusercontent.com</code>) using your existing GitHub session, to count added and removed lines per file. The diff is processed in memory and not sent anywhere else.</li>
+      </ul>
+
+      <h2>What Skim stores</h2>
+      <ul>
+        <li><b>Your settings:</b> the presets you tick and the file patterns you write, per repository. They are kept in <code>chrome.storage.sync</code>, which Chrome syncs between your own signed-in browsers.</li>
+        <li><b>Line counts per pull request:</b> kept in <code>chrome.storage.session</code> to make reloads faster. Chrome clears this when the browser closes.</li>
+        <li><b>Whether you clicked "Show" on a pull request:</b> kept in the tab's <code>sessionStorage</code>, cleared when the tab closes.</li>
+      </ul>
+
+      <h2>What Skim does not do</h2>
+      <ul>
+        <li>It does not send any data to the developer or to any third party.</li>
+        <li>It has no analytics, tracking, advertising or remote code.</li>
+        <li>It only connects to <code>github.com</code> and <code>patch-diff.githubusercontent.com</code>.</li>
+      </ul>
+
+      <h2>Permissions</h2>
+      <table>
+        <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td><code>storage</code></td><td>Save your settings and cache line counts, as described above.</td></tr>
+          <tr><td><code>https://github.com/*</code></td><td>Run on pull request pages and download the pull request's <code>.diff</code>.</td></tr>
+          <tr><td><code>https://patch-diff.githubusercontent.com/*</code></td><td>Follow GitHub's redirect for the <code>.diff</code> download.</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Removing your data</h2>
+      <p>Uninstalling Skim removes all data it stored. You can also reset a repository to the default settings from the popup.</p>
+
+      <h2>Changes</h2>
+      <p>Changes to this policy will be published on this page, with a new date at the top.</p>
+
+      <h2>Contact</h2>
+      <p>Open an issue at <a href="https://github.com/ninadsutrave/skim/issues">github.com/ninadsutrave/skim</a>, or reach Ninad Sutrave via <a href="https://ninadsutrave.com">ninadsutrave.com</a>.</p>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-row">
+        <span>© 2026 <a href="https://ninadsutrave.com">Ninad Sutrave</a> · MIT License</span>
+        <span><a href="privacy.html">Privacy</a> · <a href="https://github.com/ninadsutrave/skim">GitHub</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>

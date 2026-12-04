@@ -434,3 +434,19 @@ section { padding: 120px 0 0; }
   .gh-stat { order: -1; flex-basis: 100%; margin: 0 0 10px; }
   .gh-title { font-size: 17px; }
 }
+
+/* ---------- Privacy page ---------- */
+.legal { padding: 88px 0 100px; }
+.legal .wrap { max-width: 760px; }
+.legal h1 { font-size: clamp(40px, 6vw, 64px); }
+.legal h2 { margin: 44px 0 12px; font-size: 24px; letter-spacing: -0.02em; line-height: 1.2; }
+.legal p, .legal li { color: var(--fg); font-size: 17px; line-height: 1.65; }
+.legal .updated { margin: 18px 0 32px; color: var(--muted); font-size: 15px; }
+.legal ul { padding-left: 20px; }
+.legal li + li { margin-top: 8px; }
+.legal code { font: 0.86em var(--mono); padding: 1px 6px; border-radius: 6px; background: var(--card); border: 1px solid var(--card-line); }
+.legal table { width: 100%; border-collapse: collapse; font-size: 15.5px; border: 1px solid var(--card-line); border-radius: 12px; overflow: hidden; }
+.legal th, .legal td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--card-line); }
+.legal th { background: var(--card); font-weight: 600; }
+.legal tr:last-child td { border-bottom: 0; }
+.legal a { color: var(--green-hi); }

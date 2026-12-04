@@ -54,4 +54,4 @@ Filter which files are shown when reviewing a GitHub pull request, and adjust th
 
 **Data usage:** collects none of the listed data types. Certify all three statements (no selling, no unrelated use, no creditworthiness use).
 
-**Privacy policy URL:** https://github.com/ninadsutrave/skim/blob/main/PRIVACY.md
+**Privacy policy URL:** https://ninadsutrave.github.io/skim/privacy.html

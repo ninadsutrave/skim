@@ -1,0 +1,45 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+  .canvas { width: 1280px; height: 800px; }
+  .head { position: absolute; left: 72px; top: 64px; }
+  .head .brand { margin-bottom: 34px; }
+  h1 { font-size: 62px; }
+  .lede { margin-top: 18px; font-size: 19px; width: 470px; }
+  .window { position: absolute; left: 72px; top: 330px; width: 1000px; }
+  .ring { position: absolute; left: 873px; top: 164px; width: 118px; height: 24px; border-radius: 999px;
+          box-shadow: 0 0 0 2px var(--green-hi), 0 0 0 7px rgba(86,211,100,0.22), 0 0 24px rgba(86,211,100,0.6); }
+  .lens { position: absolute; right: 48px; top: 126px; padding: 22px 28px 26px; }
+  .lens .k { font-size: 14px; color: var(--muted); margin-bottom: 14px; letter-spacing: 0.01em; }
+  .lens .gh { font-size: 27px; }
+  svg.link { position: absolute; left: 0; top: 0; overflow: visible; z-index: 5; }
+  .fade { position: absolute; left: 0; right: 0; bottom: 0; height: 140px; background: linear-gradient(transparent, rgba(5,7,10,0.95)); }
+</style>
+<div class="canvas">
+  <div class="head">
+    <div class="brand"><img src="mark.svg" alt="">Skim</div>
+    <h1>Review the code.<br><span class="grad">Skip the noise.</span></h1>
+    <p class="lede">Tests, docs, lock files and generated code drop out of the diff, and the +/− counts follow.</p>
+  </div>
+  <div class="window">
+    <div class="bar"><i></i><i></i><i></i><span class="url">github.com/django/django/pull/22026/changes</span></div>
+    <img src="img/pr-on.png" alt="">
+    <div class="ring"></div>
+  </div>
+  <div class="fade"></div>
+  <svg class="link" width="1280" height="800">
+    <path id="p" fill="none" stroke="#56d364" stroke-width="2" stroke-dasharray="5 6" opacity="0.9"/>
+    <circle id="c" r="4" fill="#56d364"/>
+  </svg>
+  <div class="lens glass">
+    <div class="k">Added to every pull request</div>
+    <div class="gh"><span class="add">+193</span><span class="del">−148</span><span class="sq"><b class="a"></b><b class="a"></b><b class="d"></b><b class="d"></b><b></b></span><span class="pill spot">13 files hidden · Show</span></div>
+  </div>
+</div>
+<script>
+const a=document.querySelector('.lens .pill').getBoundingClientRect(), b=document.querySelector('.ring').getBoundingClientRect();
+const x1=a.left+a.width/2, y1=a.bottom+4, x2=b.left+b.width/2, y2=b.top-6;
+document.getElementById('p').setAttribute('d',`M ${x1} ${y1} C ${x1} ${(y1+y2)/2}, ${x2} ${(y1+y2)/2}, ${x2} ${y2}`);
+const c=document.getElementById('c'); c.setAttribute('cx',x1); c.setAttribute('cy',y1);
+</script>

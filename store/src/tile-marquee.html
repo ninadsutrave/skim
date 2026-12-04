@@ -1,0 +1,24 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+  .canvas { width: 1400px; height: 560px; padding: 64px 72px; }
+  .head { display: flex; align-items: center; gap: 14px; }
+  .head img { width: 52px; height: 52px; }
+  .head b { font-size: 38px; font-weight: 750; letter-spacing: -0.04em; }
+  h1 { margin-top: 48px; font-size: 64px; }
+  .lede { margin-top: 20px; font-size: 20px; width: 500px; }
+  .window { position: absolute; left: 700px; top: 150px; width: 820px; }
+  .lens { position: absolute; left: 740px; top: 64px; padding: 18px 24px; z-index: 6; }
+  .lens .gh { font-size: 24px; }
+</style>
+<div class="canvas">
+  <div class="head"><img src="mark.svg" alt=""><b>Skim</b></div>
+  <h1>Review the code.<br><span class="grad">Skip the noise.</span></h1>
+  <p class="lede">Hide tests, docs and lock files from GitHub pull requests, per repo.</p>
+  <div class="window">
+    <div class="bar"><i></i><i></i><i></i><span class="url">github.com/django/django/pull/22026/changes</span></div>
+    <img src="img/pr-on.png" alt="">
+  </div>
+  <div class="lens glass"><div class="gh"><span class="add">+193</span><span class="del">−148</span><span class="sq"><b class="a"></b><b class="a"></b><b class="d"></b><b class="d"></b><b></b></span><span class="pill spot">13 files hidden · Show</span></div></div>
+</div>

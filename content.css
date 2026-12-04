@@ -1,0 +1,35 @@
+html.skim-on [data-skim-hidden] {
+  display: none !important;
+}
+
+.skim-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 8px;
+  padding: 0 8px;
+  height: 20px;
+  font: 500 12px/20px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--fgColor-muted, #59636e);
+  background: transparent;
+  border: 1px solid var(--borderColor-default, #d1d9e0);
+  border-radius: 10px;
+  cursor: pointer;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.skim-toggle:hover {
+  color: var(--fgColor-default, #1f2328);
+}
+
+.skim-toggle--floating {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 100;
+  height: 28px;
+  border-radius: 14px;
+  background: var(--bgColor-default, #fff);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}

@@ -1,0 +1,16 @@
+{
+  "name": "skim",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome extension that hides tests, docs, lock files or any pattern from GitHub pull request reviews.",
+  "license": "MIT",
+  "author": "Ninad Sutrave (https://ninadsutrave.com)",
+  "repository": "github:ninadsutrave/skim",
+  "scripts": {
+    "test": "node --test tests/",
+    "package": "./package.sh"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

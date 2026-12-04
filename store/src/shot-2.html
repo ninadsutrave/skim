@@ -1,0 +1,41 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+  .canvas { width: 1280px; height: 800px; padding: 64px 72px; }
+  h1 { margin-top: 26px; font-size: 54px; }
+  .lede { margin-top: 16px; font-size: 19px; }
+  .row { position: relative; margin-top: 22px; padding: 26px 34px; display: flex; justify-content: space-between; align-items: center; }
+  .rows { margin-top: 40px; }
+  .row .gh { font-size: 24px; }
+  .row.off { opacity: 0.6; }
+  .row.on { box-shadow: 0 0 0 1px rgba(86,211,100,0.45), 0 30px 60px -20px rgba(0,0,0,0.7), 0 0 60px -10px rgba(86,211,100,0.25); }
+  .tag { position: absolute; left: 34px; top: -11px; padding: 3px 10px; border-radius: 999px; font: 600 12px var(--sans); letter-spacing: 0.04em; text-transform: uppercase; }
+  .off .tag { background: #2f353d; color: #c9d1d9; }
+  .on .tag { background: var(--green-hi); color: #04130a; }
+  .stats { margin-top: 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .stat { padding: 22px 26px; }
+  .stat .n { display: block; font-size: 44px; font-weight: 750; letter-spacing: -0.04em; }
+  .stat .n s { color: #6e7681; font-weight: 500; text-decoration-thickness: 2px; margin-right: 6px; }
+  .stat .t { display: block; margin-top: 6px; color: var(--muted); font-size: 15px; }
+</style>
+<div class="canvas">
+  <span class="chip">Counts that add up</span>
+  <h1>The numbers match what<br><span class="grad">you actually review.</span></h1>
+  <p class="lede">Hidden files leave the +/− line counts, the diffstat squares and the Files changed tab.</p>
+  <div class="rows">
+    <div class="row off glass"><span class="tag">Without Skim</span>
+      <span class="gh"><span class="tab">Files changed <span class="count">106</span></span></span>
+      <span class="gh"><span class="add">+271</span><span class="del">−163</span><span class="sq"><b class="a"></b><b class="a"></b><b class="a"></b><b class="d"></b><b></b></span><span class="pill">Hide 13 files</span></span>
+    </div>
+    <div class="row on glass"><span class="tag">With Skim</span>
+      <span class="gh"><span class="tab">Files changed <span class="count">93</span></span></span>
+      <span class="gh"><span class="add">+193</span><span class="del">−148</span><span class="sq"><b class="a"></b><b class="a"></b><b class="d"></b><b class="d"></b><b></b></span><span class="pill spot">13 files hidden · Show</span></span>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat glass"><b class="n"><s>106</s><span class="grad">93</span></b><span class="t">files to read · django#22026</span></div>
+    <div class="stat glass"><b class="n"><s>964</s><span class="grad">7</span></b><span class="t">files to read · TypeScript#65291</span></div>
+    <div class="stat glass"><b class="n"><span class="grad">~10 ms</span></b><span class="t">to filter a 900-file PR, locally</span></div>
+  </div>
+</div>

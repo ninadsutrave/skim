@@ -1,0 +1,31 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+  .canvas { width: 1280px; height: 800px; padding: 64px 72px; }
+  h1 { margin-top: 26px; font-size: 54px; }
+  .lede { margin-top: 16px; font-size: 19px; width: 900px; }
+  .grid { margin-top: 42px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .cell { padding: 22px 22px; height: 146px; border-radius: 16px; }
+  .cell b { display: block; font-size: 18px; font-weight: 650; letter-spacing: -0.01em; }
+  .cell code { display: block; margin-top: 10px; font: 13.5px/1.5 var(--mono); color: #8b949e; text-decoration: line-through; text-decoration-color: rgba(248,81,73,0.7); }
+  .own { grid-column: span 4; height: auto; display: flex; align-items: center; gap: 28px; box-shadow: 0 0 0 1px rgba(86,211,100,0.4), 0 0 60px -10px rgba(86,211,100,0.25); }
+  .own b { color: var(--green-hi); white-space: nowrap; }
+  .own code { margin: 0; color: #c9d1d9; text-decoration: none; font-size: 15px; word-spacing: 10px; }
+</style>
+<div class="canvas">
+  <span class="chip">Tests, recognised</span>
+  <h1>Knows test files in <span class="grad">11 languages.</span></h1>
+  <p class="lede">Folders like test/, __tests__/ and testdata/, plus each language's naming. Look-alikes such as Contest.java stay visible.</p>
+  <div class="grid">
+    <div class="cell glass"><b>Go</b><code>handler_test.go</code><code>testdata/</code></div>
+    <div class="cell glass"><b>JavaScript · TypeScript</b><code>cart.test.tsx</code><code>__tests__/</code></div>
+    <div class="cell glass"><b>Python</b><code>test_models.py</code><code>conftest.py</code></div>
+    <div class="cell glass"><b>Java · Kotlin</b><code>OrderServiceTest.java</code><code>src/androidTest/</code></div>
+    <div class="cell glass"><b>Rust</b><code>tests/parse.rs</code><code>src/tests.rs</code></div>
+    <div class="cell glass"><b>C · C++</b><code>parser_unittest.cc</code><code>test_hash.c</code></div>
+    <div class="cell glass"><b>C#</b><code>Api.Tests/</code><code>CartTests.cs</code></div>
+    <div class="cell glass"><b>Swift</b><code>AppTests/</code><code>LoginViewTests.swift</code></div>
+    <div class="cell glass own"><b>Plus your own patterns</b><code>*.snap e2e/ /migrations/ src/**/*.gen.ts !README.md</code></div>
+  </div>
+</div>

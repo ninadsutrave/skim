@@ -1,0 +1,31 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+  .canvas { width: 1280px; height: 800px; padding: 64px 72px; }
+  .left { width: 560px; }
+  h1 { margin-top: 26px; font-size: 54px; }
+  .lede { margin-top: 16px; font-size: 19px; }
+  .list { margin-top: 34px; display: grid; gap: 10px; }
+  .item { display: grid; grid-template-columns: 130px 1fr; align-items: center; padding: 14px 18px; border-radius: 12px; }
+  .item span { color: #c9d1d9; font-size: 16px; font-weight: 500; }
+  .item code { font: 14px var(--mono); color: var(--green-hi); }
+  .popup { position: absolute; right: 72px; top: 56px; width: 486px; height: 744px; overflow: hidden; border-radius: 18px;
+           box-shadow: 0 0 0 1px rgba(255,255,255,0.12), 0 50px 100px -20px rgba(0,0,0,0.9), 0 0 120px -20px rgba(63,185,80,0.35); background: #0d1117; }
+  .popup img { display: block; width: 486px; }
+</style>
+<div class="canvas">
+  <div class="left">
+    <span class="chip">Your rules, per repo</span>
+    <h1>Hide what you<br><span class="grad">never read.</span></h1>
+    <p class="lede">Tick presets or write patterns like .gitignore. Set them once for every repo, or differently for each.</p>
+    <div class="list">
+      <div class="item glass"><span>Tests</span><code>*_test.go  *.spec.ts  test/</code></div>
+      <div class="item glass"><span>Docs</span><code>*.md  *.rst  docs/</code></div>
+      <div class="item glass"><span>Lock files</span><code>go.sum  yarn.lock  Cargo.lock</code></div>
+      <div class="item glass"><span>Generated</span><code>*.pb.go  *.min.js  vendor/</code></div>
+      <div class="item glass"><span>Keep one</span><code>!docs/releases/</code></div>
+    </div>
+  </div>
+  <div class="popup"><img src="img/popup.png" alt=""></div>
+</div>

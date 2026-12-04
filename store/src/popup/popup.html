@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Skim</title>
+  <link rel="stylesheet" href="../../../popup.css">
+</head>
+<body>
+  <header>
+    <h1>Skim</h1>
+    <p class="sub">Hide files from GitHub pull request reviews.</p>
+  </header>
+
+  <nav class="scope" role="tablist" aria-label="Settings for">
+    <button type="button" role="tab" id="tab-repo" data-scope="repo"></button>
+    <button type="button" role="tab" id="tab-all" data-scope="all">All repos</button>
+  </nav>
+
+  <p class="status" id="status"></p>
+
+  <section>
+    <h2>Hide</h2>
+    <div id="presets"></div>
+  </section>
+
+  <section>
+    <h2><label for="patterns">Your patterns</label></h2>
+    <textarea id="patterns" rows="5" spellcheck="false" placeholder="*.md&#10;docs/&#10;!README.md"></textarea>
+    <p class="help">One per line, like .gitignore. <code>*.md</code> any Markdown file, <code>docs/</code> any docs folder, <code>/docs/</code> only the top one, <code>!README.md</code> keep a file shown.</p>
+  </section>
+
+  <script src="stub.js"></script>
+  <script src="../../../lib.js"></script>
+  <script src="../../../popup.js"></script>
+</body>
+</html>

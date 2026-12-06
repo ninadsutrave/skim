@@ -6,13 +6,13 @@ Skim is a Chrome extension that hides the files you don't want to review in a Gi
 
 ![Skim on a GitHub pull request](store/screenshot-1-review.png)
 
-**Website and live demo:** [ninadsutrave.github.io/skim](https://ninadsutrave.github.io/skim/)
+**[Add to Chrome](https://chromewebstore.google.com/detail/nkmmhmihnhebkfpbkjgakcechgegepma)** · **Website and live demo:** [ninadsutrave.github.io/skim](https://ninadsutrave.github.io/skim/)
 
 It works on both GitHub review pages, `/pull/<n>/changes` (new) and `/pull/<n>/files` (classic), on public and private repos. Nothing leaves your browser: see the [privacy policy](https://ninadsutrave.github.io/skim/privacy.html).
 
 ## Install
 
-- **Chrome Web Store:** coming soon.
+- **Chrome Web Store:** [Skim for GitHub PRs](https://chromewebstore.google.com/detail/nkmmhmihnhebkfpbkjgakcechgegepma)
 - **From source:** see [Install (unpacked)](#install-unpacked).
 
 ## On the PR page

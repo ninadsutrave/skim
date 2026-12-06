@@ -38,7 +38,8 @@ Privacy: Skim runs entirely in your browser. It reads the pull request page and 
 4. store/screenshot-4-languages.png
 **Small promo tile (440×280):** store/promo-small-440x280.png
 **Marquee promo tile (1400×560):** store/promo-marquee-1400x560.png
-**Homepage / support URL:** leave blank (no public repo yet)
+**Homepage URL:** https://ninadsutrave.github.io/skim/
+**Support URL:** https://github.com/ninadsutrave/skim/issues
 
 ## Privacy tab
 

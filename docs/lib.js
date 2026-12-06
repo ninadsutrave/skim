@@ -26,8 +26,8 @@
     new RegExp(`[_-](test|tests|spec|unittest|unittests)\\.${CODE}$`, 'i'),
     // Python, C, C++: test_foo.py, test_foo.c, test_foo.cpp
     new RegExp(`(^|/)tests?_[^/]+\\.${CODE}$`, 'i'),
-    // Java, Kotlin, C#, Swift, C++, PHP: FooTest.java, FooTests.cs, FooTests.swift, FooTest.cpp, FooTestCase.php
-    new RegExp(`[a-z0-9](Test|Tests|TestCase|TestCases|UnitTest|UnitTests)\\.${CODE}$`),
+    // Java, Kotlin, C#, Swift, C++, PHP: FooTest.java, FooTests.cs, FooTests.swift, LoginUITests.swift, FooTest.cpp, FooTestCase.php
+    new RegExp(`[a-z0-9](UI)?(Test|Tests|TestCase|TestCases|UnitTest|UnitTests)\\.${CODE}$`),
     // JVM integration tests and specs: FooIT.java, FooSpec.kt (Kotest), FooSpec.groovy (Spock)
     /[a-z0-9](IT|ITCase|Spec|Specs)\.(java|kt|kts|scala|groovy)$/,
     // Whole-file test modules: tests.py (Django), conftest.py (pytest), tests.rs / test.rs (Rust)

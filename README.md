@@ -62,7 +62,7 @@ Any file inside `test`, `tests`, `testsuite`, `testsuites`, `testing`, `e2e`, `_
 | Java | `PaymentServiceTest.java`, `OrderTests.java`, `OrderRepoIT.java` |
 | Kotlin | `FooTest.kt`, `CartSpec.kt` (Kotest) |
 | C# | `OrderTests.cs`, `OrderServiceTest.cs` |
-| Swift | `LoginTests.swift`, files in `MyAppTests/` or `MyAppUITests/` |
+| Swift | `LoginTests.swift`, `LoginUITests.swift`, files in `MyAppTests/` or `MyAppUITests/` |
 | C, C++ | `socket_test.cc`, `socket_unittest.cpp`, `test_buffer.c`, `SocketTest.cpp` |
 
 File name rules only apply to source files, so `openapi-spec.yaml` or `messages.it.js` stay visible.

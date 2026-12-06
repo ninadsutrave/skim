@@ -25,7 +25,7 @@ const byLanguage = {
   c: ['src/test_buffer.c', 'src/buffer_test.c', 'src/buffer_tests.h'],
   csharp: ['Acme.Tests/OrderTests.cs', 'Acme.UnitTests/Order.cs', 'src/OrderServiceTest.cs', 'Acme.IntegrationTests/Api.cs'],
   kotlin: ['app/src/test/kotlin/FooTest.kt', 'app/src/androidTest/kotlin/MainScreen.kt', 'shared/src/commonTest/kotlin/Repo.kt', 'app/src/main/kotlin/CartSpec.kt', 'app/CartTests.kt'],
-  swift: ['MyAppTests/LoginTests.swift', 'MyAppUITests/Onboarding.swift', 'Sources/Cart/CartTests.swift', 'Tests/CartKitTests/Cart.swift'],
+  swift: ['MyAppTests/LoginTests.swift', 'App/LoginUITests.swift', 'Sources/Onboarding/OnboardingUITest.swift', 'MyAppUITests/Onboarding.swift', 'Sources/Cart/CartTests.swift', 'Tests/CartKitTests/Cart.swift'],
 };
 
 for (const [lang, paths] of Object.entries(byLanguage)) {
@@ -54,6 +54,8 @@ test('non-test files stay visible', () => {
     'src/manifest.rs',
     'src/protest.cpp',
     'Sources/Cart/Cart.swift',
+    'Sources/Login/LoginUI.swift',
+    'Sources/Theme/GUITests.md',
     'app/src/main/kotlin/Cart.kt',
     'pkg/repos/plan/planModel/model.go',
   ]) assert.ok(!isTestPath(p), p);

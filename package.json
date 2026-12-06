@@ -1,6 +1,6 @@
 {
   "name": "skim",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Chrome extension that hides tests, docs, lock files or any pattern from GitHub pull request reviews.",
   "license": "MIT",

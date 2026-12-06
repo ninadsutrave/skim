@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Skim for GitHub PRs",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Hide tests, docs, lock files or any pattern from GitHub pull request reviews, per repo. The +/- counts leave them out too.",
   "icons": {
     "16": "icons/icon16.png",
